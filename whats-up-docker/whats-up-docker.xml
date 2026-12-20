@@ -36,7 +36,7 @@ Many supported registries&#xD;
   <Category>HomeAutomation: Tools:</Category>
   <WebUI>http://[IP]:[PORT:3000]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/eIUvk2Y.png</Icon>
+  <Icon>https://raw.githubusercontent.com/AlexGreenUK/unraid-templates/main/images/whats-up-docker-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
